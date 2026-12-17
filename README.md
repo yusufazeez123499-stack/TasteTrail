@@ -7,7 +7,7 @@ A React Native app that helps people discover meals and learn how to cook them.
 ## Project overview
 Users can search meals by name or browse by category, see results with photos, and open a meal to read its ingredients and instructions.
 
-**Status:** first working version of the code added; testing in progress.
+**Status:** working and tested on an Android phone with Expo Go (search, categories, meal details, favorites, empty results and no-internet error).
 
 ## Features
 - Search by name and browse by category
@@ -24,7 +24,7 @@ React Native with Expo, React Navigation, custom `useApiData()` hook, Expo Vecto
 
 ## Setup steps
 1. Clone the repository: `git clone https://github.com/yusufazeez123499-stack/TasteTrail.git`
-2. Install packages: `cd TasteTrail && npm install`
+2. Install packages: `cd TasteTrail`, then `npm install`
 3. Start the app: `npx expo start`
 4. Scan the QR code with Expo Go.
 
@@ -37,4 +37,10 @@ React Native with Expo, React Navigation, custom `useApiData()` hook, Expo Vecto
 Yusuf Azeez: design, wireframes, development, testing, documentation and video presentation (100%).
 
 ## Screenshots
-To be added during development.
+| Home | Meal List | Meal Details |
+|---|---|---|
+| ![Home screen](screenshot-home.png) | ![Meal list screen](screenshot-meal-list.png) | ![Meal details screen](screenshot-details.png) |
+
+| Search results | No results | No internet |
+|---|---|---|
+| ![Search results](screenshot-search.png) | ![No results message](screenshot-no-results.png) | ![Error message](screenshot-error.png) |
